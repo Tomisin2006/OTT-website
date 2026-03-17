@@ -8,28 +8,28 @@ type device = {
 
 const Devices: device[] = [
   { 
-    images: { svg: "/icons/smartphone.svg" }, 
+    images: { svg: "/Icons/smartphone.svg" }, 
     name: "SmartPhone", 
     description: "StreamVibe is optimized for both Android and iOS smartphones. Download our app from the Google Play Store or the Apple App Store" 
 },
   { 
-    images: { svg: "/icons/tablet.svg" }, 
+    images: { svg: "/Icons/tablet.svg" }, 
     name: "Tablet", 
     description: "StreamVibe is optimized for both Android and iOS smartphones. Download our app from the Google Play Store or the Apple App Store" },
   { 
-    images: { svg: "/icons/smartTv.svg" }, 
+    images: { svg: "/Icons/smartTv.svg" }, 
     name: "Smart TV", 
     description: "StreamVibe is optimized for both Android and iOS smartphones. Download our app from the Google Play Store or the Apple App Store" },
   { images: { svg: "/images/Laptops.svg" }, 
   name: "Laptops", 
   description: "StreamVibe is optimized for both Android and iOS smartphones. Download our app from the Google Play Store or the Apple App Store" 
 },
-  { images: { svg: "/icons/GamingConsole.svg" }, 
+  { images: { svg: "/Icons/GamingConsole.svg" }, 
   name: "Gaming Consoles", 
   description: "StreamVibe is optimized for both Android and iOS smartphones. Download our app from the Google Play Store or the Apple App Store" 
 },
   { 
-    images: { svg: "/icons/Vrheadsets.svg" }, 
+    images: { svg: "/Icons/Vrheadsets.svg" }, 
     name: "VR Headsets", 
     description: "StreamVibe is optimized for both Android and iOS smartphones. Download our app from the Google Play Store or the Apple App Store"
  },

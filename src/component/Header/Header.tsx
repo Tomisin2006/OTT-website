@@ -15,7 +15,7 @@ You can also create your own watchlists, so you can easily find the content you 
         </p>
 <div className="flex justify-center mt-2 sm:mt-4">
           <button className="flex items-center gap-1 bg-red-700 rounded-xl px-3 py-3 text-sm text-white">
-            <img src="/icons/icon.svg" alt="" className="w-4 h-4 sm:w-4 sm:h-4" />
+            <img src="/Icons/icon.svg" alt="" className="w-4 h-4 sm:w-4 sm:h-4" />
             <span>Start Watching Now</span>
           </button>
         </div>

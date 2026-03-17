@@ -45,9 +45,9 @@ export default function Explore() {
         </div>
 
         <div className="flex gap-2 sm:gap-4 mt-4 sm:mt-0">
-          <img src="/icons/Button1.svg" alt="" className="w-8 h-8 sm:w-10 sm:h-10" />
-          <img src="/icons/indicatorsContainer.svg" alt="" className="w-8 h-8 sm:w-10 sm:h-10" />
-          <img src="/icons/Button2.svg" alt="" className="w-8 h-8 sm:w-10 sm:h-10" />
+          <img src="/Icons/Button1.svg" alt="" className="w-8 h-8 sm:w-10 sm:h-10" />
+          <img src="/Icons/indicatorsContainer.svg" alt="" className="w-8 h-8 sm:w-10 sm:h-10" />
+          <img src="/Icons/Button2.svg" alt="" className="w-8 h-8 sm:w-10 sm:h-10" />
         </div>
       </div>
 <div className="pt-6 sm:pt-8 md:pt-10">
