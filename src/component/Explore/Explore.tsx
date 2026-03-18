@@ -65,7 +65,7 @@ export default function Explore() {
               <p className="text-white flex justify-between w-full">
                 {items.Genre}
                 <span>
-                  <img src="/icons/Vector.svg" alt="Arrow" className="w-4 h-4" />
+                  <img src="/Icons/Vector.svg" alt="Arrow" className="w-4 h-4" />
                 </span>
               </p>
             </div>
